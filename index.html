@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    
+  
+
+ <header class="header">
+
+   <h1>Cafe</h1>
+
+      <nav class="navbar">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <section class="photo">
+    <img src="image/pexels-apgpotr-683039.jpg" alt="Store Banner">
+  </section>
+
+
+<div class="layout">
+  <section class="products">
+    <div class="product-grid">
+   
+       <div class="product">
+    <img src="image/tea-cup.png" alt="tea">
+
+  <h2>tea</h2>
+  <button onclick="decreaseItem('tea')">−</button>
+     <span id="tea-count">0</span>
+  <button onclick="increaseItem('tea')">+</button>
+</div>
+
+<div class="product">
+      <img src="image/coffee-cup.png" alt="coffee">
+  <h2>coffee</h2>
+  <button onclick="decreaseItem('coffee')">−</button>
+  <span id="coffee-count">0</span>
+  <button onclick="increaseItem('coffee')">+</button>
+</div>
+
+<div class="product">
+      <img src="image/coffee-cup.png" alt="coffee">
+  <h2>Espresso</h2>
+  <button onclick="decreaseItem('Espresso')">−</button>
+  <span id="Espresso-count">0</span>
+  <button onclick="increaseItem('Espresso')">+</button>
+</div>
+
+
+<div class="product">
+      <img src="image/coffee-cup.png" alt="coffee">
+  <h2>Americano</h2>
+  <button onclick="decreaseItem('Americano')">−</button>
+  <span id="Americano-count">0</span>
+  <button onclick="increaseItem('Americano')">+</button>
+</div>
+<div class="product">
+      <img src="image/coffee-cup.png" alt="coffee">
+  <h2>Latte</h2>
+  <button onclick="decreaseItem('Latte')">−</button>
+  <span id="Latte-count">0</span>
+  <button onclick="increaseItem('Latte')">+</button>
+</div>
+
+<div class="product">
+      <img src="image/coffee-cup.png" alt="coffee">
+  <h2>Cappuccino</h2>
+  <button onclick="decreaseItem('Cappuccino')">−</button>
+  <span id="Cappuccino-count">0</span>
+  <button onclick="increaseItem('Cappuccino')">+</button>
+</div>
+
+
+    </div>
+  </section>
+
+  <aside class="cart">
+    <h3>Cart</h3>
+    <ul id="cart-list">
+      <li>tea: </li>
+      <li>coffee: </li>
+      <li>Espresso: </li>
+      <li>Americano: </li>
+      <li>Latte: </li>
+      <li>Cappuccino: </li>
+    </ul>
+    <button class="clear-btn" onclick="clearCart()">Clear Cart</button>
+  </aside>
+
+
+
+</div>
+
+
+
+
+
+
+
+  <footer class="footer">
+  <p> All rights reserved 2025 | &copy; Tea and Coffee site  </p>
+  <p>Follow us on:</p>
+  <div class="social-icons">
+    <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+  </div>
+  <p><a href="#">سياسة الخصوصية</a> | <a href="#">الشروط والأحكام</a></p>
+</footer>
+
+
+
+
+
+
+
+
+
+    <script src="script.js/script.js"></script>
+
+</body>
+</html>
