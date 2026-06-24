@@ -1,125 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Shop | Premium Tea & Coffee</title>
+  <meta name="description" content="Order premium tea and coffee with a modern cafe-inspired cart experience. Responsive and accessible cafe ordering page.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
 </head>
 <body>
-    
-  
-
- <header class="header">
-
-   <h1>Cafe</h1>
-
-      <nav class="navbar">
-    <ul>
-      <li><a href="#home">Home</a></li>
-      <li><a href="#products">Products</a></li>
-      <li><a href="#about">About Us</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="eyebrow">Premium Cafe</span>
+        <h1>Cafe</h1>
+        <p class="brand-tag">Handcrafted tea & coffee experiences</p>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <section class="photo">
-    <img src="image/pexels-apgpotr-683039.jpg" alt="Store Banner">
-  </section>
+  <main class="page-content" role="main">
+    <section id="home" class="hero-section">
+      <div class="hero-copy">
+        <span class="eyebrow">Fresh from the cafe</span>
+        <h2>Discover your new favorite brew</h2>
+        <p>A premium menu of tea and coffee</p>
+        <a class="btn btn-primary" href="#products">Explore menu</a>
+      </div>
+      <div class="hero-media">
+        <img src="image/pexels-apgpotr-683039.jpg" alt="Artisan cafe interior with coffee and tea service">
+      </div>
+    </section>
+
+    <section id="products" class="products-section">
+      <div class="section-header">
+        <span class="eyebrow">Menu</span>
+        <h2>Featured drinks</h2>
+      </div>
+
+      <div class="product-layout">
+        <section class="product-list" aria-label="Product selection">
+          <div class="product-grid" id="product-grid"></div>
+        </section>
+
+        <aside class="cart-panel" aria-labelledby="cart-title">
+          <div class="cart-header">
+            <h2 id="cart-title">Your order</h2>
+            <p class="cart-status" id="cart-status">No items selected yet.</p>
+          </div>
+          <div class="cart-summary" aria-live="polite" aria-atomic="true">
+            <p class="cart-total">Total items: <span id="total-count">0</span></p>
+          </div>
+          <ul id="cart-list" class="cart-list"></ul>
+          <button class="clear-btn" type="button" id="clear-cart">Clear cart</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="info-section">
+      <div class="section-header">
+        <span class="eyebrow">About us</span>
+        <h2>Made for coffee lovers</h2>
+      </div>
+      <p>Every cup is crafted from carefully selected beans and leaves, served with a calm, elegant experience.</p>
+    </section>
+
+    <section id="contact" class="info-section contact-section">
+      <div class="section-header">
+        <span class="eyebrow">Contact</span>
+        <h2>Let's talk coffee</h2>
+      </div>
+      <p>Questions about our menu or service? Reach out and we'll be happy to help.</p>
+      <a class="link-secondary" href="mailto:hello@cafesite.example">hello@cafesite.example</a>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
 
 
-<div class="layout">
-  <section class="products">
-    <div class="product-grid">
-   
-       <div class="product">
-    <img src="image/tea-cup.png" alt="tea">
-
-  <h2>tea</h2>
-  <button onclick="decreaseItem('tea')">−</button>
-     <span id="tea-count">0</span>
-  <button onclick="increaseItem('tea')">+</button>
-</div>
-
-<div class="product">
-      <img src="image/coffee-cup.png" alt="coffee">
-  <h2>coffee</h2>
-  <button onclick="decreaseItem('coffee')">−</button>
-  <span id="coffee-count">0</span>
-  <button onclick="increaseItem('coffee')">+</button>
-</div>
-
-<div class="product">
-      <img src="image/coffee-cup.png" alt="coffee">
-  <h2>Espresso</h2>
-  <button onclick="decreaseItem('Espresso')">−</button>
-  <span id="Espresso-count">0</span>
-  <button onclick="increaseItem('Espresso')">+</button>
-</div>
 
 
-<div class="product">
-      <img src="image/coffee-cup.png" alt="coffee">
-  <h2>Americano</h2>
-  <button onclick="decreaseItem('Americano')">−</button>
-  <span id="Americano-count">0</span>
-  <button onclick="increaseItem('Americano')">+</button>
-</div>
-<div class="product">
-      <img src="image/coffee-cup.png" alt="coffee">
-  <h2>Latte</h2>
-  <button onclick="decreaseItem('Latte')">−</button>
-  <span id="Latte-count">0</span>
-  <button onclick="increaseItem('Latte')">+</button>
-</div>
-
-<div class="product">
-      <img src="image/coffee-cup.png" alt="coffee">
-  <h2>Cappuccino</h2>
-  <button onclick="decreaseItem('Cappuccino')">−</button>
-  <span id="Cappuccino-count">0</span>
-  <button onclick="increaseItem('Cappuccino')">+</button>
-</div>
 
 
+
+    <div class="footer-inner">
+      <p>All rights reserved 2025 | &copy; Tea & Coffee</p>
+      <div class="footer-meta">
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p><a class="footer-link" href="#">Privacy Policy</a> | <a class="footer-link" href="#">Terms & Conditions</a></p>
+      </div>
     </div>
-  </section>
-
-  <aside class="cart">
-    <h3>Cart</h3>
-    <ul id="cart-list">
-      <li>tea: </li>
-      <li>coffee: </li>
-      <li>Espresso: </li>
-      <li>Americano: </li>
-      <li>Latte: </li>
-      <li>Cappuccino: </li>
-    </ul>
-    <button class="clear-btn" onclick="clearCart()">Clear Cart</button>
-  </aside>
-
-
-
-</div>
-
-
-
-
-
-
-
-  <footer class="footer">
-  <p> All rights reserved 2025 | &copy; Tea and Coffee site  </p>
-  <p>Follow us on:</p>
-  <div class="social-icons">
-    <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-    <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
-    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
-  </div>
-  <p><a href="#">سياسة الخصوصية</a> | <a href="#">الشروط والأحكام</a></p>
-</footer>
 
 
 
@@ -129,7 +115,9 @@
 
 
 
-    <script src="script.js/script.js"></script>
+  </footer>
+
+  <script src="script.js/script.js" defer></script>
 
 </body>
 </html>
